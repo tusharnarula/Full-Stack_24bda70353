@@ -1,0 +1,12 @@
+body{
+    margin: 20px;
+}
+
+svg{
+    border: 2px solid black;
+    cursor: crosshair;
+}
+
+.controls {
+  margin-bottom: 10px;
+}
